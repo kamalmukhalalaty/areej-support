@@ -1,3 +1,3 @@
-# Mibkhara (مبخرة) support
+# Mutayyab (مطيّب) support
 
-Support page, merchant guide and demo assets for the Mibkhara Salla theme.
+Support page, merchant guide and demo assets for the Mutayyab Salla theme.
