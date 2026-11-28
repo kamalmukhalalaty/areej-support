@@ -1,3 +1,3 @@
-# Areej (أريج) support
+# Dukhoon (دخون) support
 
-Support page, merchant guide and demo assets for the Areej Salla theme.
+Support page, merchant guide and demo assets for the Dukhoon Salla theme.
