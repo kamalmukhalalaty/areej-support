@@ -13,7 +13,7 @@
 <body>
 <header class="site-header"><div class="wrap">
 <a class="brand" href="../">أريج</a>
-<nav aria-label="التنقل"><a href="../">الدعم</a><a href="./">دليل التاجر</a></nav>
+<nav aria-label="التنقل"><a href="../">الدعم</a><a href="./" aria-current="page">دليل التاجر</a></nav>
 </div></header>
 <main class="wrap">
 <h1>دليل التاجر</h1>
@@ -74,16 +74,16 @@
 
 <h3>3. Product data</h3>
 <p>Areej reads fragrance data from product tags, options and the description. If a field is left empty, the defaults below apply. Lists are comma separated.</p>
-<div class="field"><strong>Scent family tags (تسميات العائلة العطرية)</strong><span>Tag a product with one of these to show its family in the fragrance bar on the product page.</span><span class="default">Default: <code dir="ltr">خشبي, زهري, شرقي, حمضي, عود, مسك, عنبر, فواكه, Woody, Floral, Oriental, Citrus, Oud, Musk, Amber, Fruity</code></span></div>
-<div class="field"><strong>Concentration labels (تسميات التركيز)</strong><span>When the product promotional title matches one of these, a concentration badge appears on the product card.</span><span class="default">Default: <code dir="ltr">EDP, EDT, EDC, Extrait, Parfum, Oil, زيت عطري, دهن عود, دهن العود, عطر زيتي</code></span></div>
-<div class="field"><strong>Size option name (اسم خيار الحجم)</strong><span>The name of the size option on your products. Its values appear in the fragrance bar separated by slashes.</span><span class="default">Default: <code dir="ltr">الحجم, Size</code></span></div>
+<div class="field"><strong>Scent family tags (<span lang="ar">تسميات العائلة العطرية</span>)</strong><span>Tag a product with one of these to show its family in the fragrance bar on the product page.</span><span class="default">Default: <code dir="ltr"><span lang="ar">خشبي, زهري, شرقي, حمضي, عود, مسك, عنبر, فواكه</span>, Woody, Floral, Oriental, Citrus, Oud, Musk, Amber, Fruity</code></span></div>
+<div class="field"><strong>Concentration labels (<span lang="ar">تسميات التركيز</span>)</strong><span>When the product promotional title matches one of these, a concentration badge appears on the product card.</span><span class="default">Default: <code dir="ltr">EDP, EDT, EDC, Extrait, Parfum, Oil, <span lang="ar">زيت عطري, دهن عود, دهن العود, عطر زيتي</span></code></span></div>
+<div class="field"><strong>Size option name (<span lang="ar">اسم خيار الحجم</span>)</strong><span>The name of the size option on your products. Its values appear in the fragrance bar separated by slashes.</span><span class="default">Default: <code dir="ltr"><span lang="ar">الحجم</span>, Size</code></span></div>
 <h3>Notes lines in the product description</h3>
 <p>Write each level in its own paragraph of the product description: label, colon, then comma-separated notes. The notes pyramid shows when at least two levels are present, and the setting <strong>عرض هرم المكونات</strong> turns it off entirely.</p>
-<div class="field"><strong>Top notes label</strong><span class="default">Default: <code dir="ltr">المكونات العليا, النفحات العليا, مقدمة العطر, Top notes</code></span></div>
-<div class="field"><strong>Heart notes label</strong><span class="default">Default: <code dir="ltr">مكونات القلب, قلب العطر, Heart notes, Middle notes</code></span></div>
-<div class="field"><strong>Base notes label</strong><span class="default">Default: <code dir="ltr">مكونات القاعدة, قاعدة العطر, Base notes</code></span></div>
+<div class="field"><strong>Top notes label</strong><span class="default">Default: <code dir="ltr"><span lang="ar">المكونات العليا, النفحات العليا, مقدمة العطر</span>, Top notes</code></span></div>
+<div class="field"><strong>Heart notes label</strong><span class="default">Default: <code dir="ltr"><span lang="ar">مكونات القلب, قلب العطر</span>, Heart notes, Middle notes</code></span></div>
+<div class="field"><strong>Base notes label</strong><span class="default">Default: <code dir="ltr"><span lang="ar">مكونات القاعدة, قاعدة العطر</span>, Base notes</code></span></div>
 <p>Example description:</p>
-<div class="sample">
+<div class="sample" lang="ar">
 <p>عطر شرقي خشبي يجمع بين دفء العود ونعومة الورد.</p>
 <p>المكونات العليا: برغموت، زعفران، ليمون</p>
 <p>مكونات القلب: ورد، ياسمين، قرفة</p>
@@ -92,12 +92,12 @@
 
 <h3>4. Home blocks</h3>
 <p>Add these from the home page editor.</p>
-<h3>Scent families</h3>
+<h4>Scent families</h4>
 <ul>
 <li><strong>Title:</strong> a heading above the row of families.</li>
 <li><strong>Families:</strong> add 3 to 8 families, each with an image, a name and a link.</li>
 </ul>
-<h3>Featured fragrance</h3>
+<h4>Featured fragrance</h4>
 <ul>
 <li><strong>Background image:</strong> a wide full-page image, about 1600×800 px.</li>
 <li><strong>Headline:</strong> the fragrance name or a standout phrase, shown in the heading font.</li>
@@ -106,7 +106,7 @@
 <li><strong>Button label and link:</strong> the button appears when both are filled in.</li>
 <li><strong>Content position:</strong> start of the page or centered, over the image.</li>
 </ul>
-<h3>Brand story</h3>
+<h4>Brand story</h4>
 <ul>
 <li><strong>Image:</strong> about 800×1000 px, shown beside the text.</li>
 <li><strong>Title and text:</strong> the block appears only when the text is filled in.</li>
